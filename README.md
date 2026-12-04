@@ -23,7 +23,7 @@ Students often waste study time passively rereading notes or struggling to struc
    cd study-buddy-mvp
 
 **Create and activate a virtual environment:**
-
+   ```bash
    python -m venv venv
    # Windows:
    venv\Scripts\activate
@@ -31,12 +31,13 @@ Students often waste study time passively rereading notes or struggling to struc
    source venv/bin/activate
 
 **Install Dependencies**
+   ```bash
    pip install -r requirements.txt
 
 **Configure Your API key**
-
-   Create a .evn file in the root directory and add your key
+   ```bash
+   //Create a .evn file in the root directory and add your key
 
 **Run the application**
-
+   ```bash
    streamlit run app.py
