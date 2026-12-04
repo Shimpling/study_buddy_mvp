@@ -17,7 +17,26 @@ Students often waste study time passively rereading notes or struggling to struc
 
 ## 🚀 Local Setup & Installation
 
-1. **Clone the repository:**
+**Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/study-buddy-mvp.git](https://github.com/YOUR_USERNAME/study-buddy-mvp.git)
+   git clone [https://github.com/Shimpling/study-buddy-mvp.git](https://github.com/Shimpling/study-buddy-mvp.git)
    cd study-buddy-mvp
+
+**Create and activate a virtual environment**
+
+python -m venv venv
+# Windows:
+venv\Scripts\activate
+# Mac/Linux:
+source venv/bin/activate
+
+**Install Dependencies**
+pip install -r requirements.txt
+
+**Configure Your API key**
+
+Create a .evn file in the root directory and add your key
+
+**Run the application**
+
+streamlit run app.py
