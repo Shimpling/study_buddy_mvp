@@ -21,6 +21,7 @@ Students often waste study time passively rereading notes or struggling to struc
    ```bash
    git clone [https://github.com/Shimpling/study-buddy-mvp.git](https://github.com/Shimpling/study-buddy-mvp.git)
    cd study-buddy-mvp
+   ```
 
 **Create and activate a virtual environment:**
    ```bash
@@ -29,15 +30,19 @@ Students often waste study time passively rereading notes or struggling to struc
    venv\Scripts\activate
    # Mac/Linux:
    source venv/bin/activate
+   ```
 
 **Install Dependencies**
    ```bash
    pip install -r requirements.txt
+   ```
 
 **Configure Your API key**
    ```bash
    //Create a .evn file in the root directory and add your key
+   ```
 
 **Run the application**
    ```bash
    streamlit run app.py
+   ```
